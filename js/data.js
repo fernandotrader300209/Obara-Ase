@@ -1,0 +1,76 @@
+// Dados de demonstração. Na fase Shopify, este arquivo deixa de ser usado.
+export const CATEGORIAS = [
+  { slug: 'velas',    nome: 'Velas de sete dias' },
+  { slug: 'estatuas', nome: 'Estátuas de Orixás' },
+  { slug: 'roupas',   nome: 'Roupas de santo' },
+  { slug: 'batas',    nome: 'Batas religiosas' },
+  { slug: 'farinha',  nome: 'Farinha' },
+  { slug: 'cachaca',  nome: 'Cachaça' },
+];
+
+export const PRODUTOS = [
+  {
+    handle: 'vela-sete-dias-branca',
+    titulo: 'Vela de Sete Dias Branca',
+    preco: 18.90,
+    categoria: 'velas',
+    imagem: 'assets/images/vela.svg',
+    descricao: 'Vela de sete dias branca, ideal para pedidos de paz, clareza e abertura de caminhos. Produzida com parafina de qualidade e pavio resistente.',
+  },
+  {
+    handle: 'vela-sete-dias-vermelha',
+    titulo: 'Vela de Sete Dias Vermelha',
+    preco: 18.90,
+    categoria: 'velas',
+    imagem: 'assets/images/vela.svg',
+    descricao: 'Vela de sete dias vermelha, indicada para trabalhos de força, paixão e proteção. Queima uniforme e longa duração.',
+  },
+  {
+    handle: 'estatua-oxum',
+    titulo: 'Estátua de Oxum',
+    preco: 89.90,
+    categoria: 'estatuas',
+    imagem: 'assets/images/estatua.svg',
+    descricao: 'Estátua de Oxum em resina, acabamento dourado, 20 cm. Representa o amor, a fertilidade e a doçura das águas doces.',
+  },
+  {
+    handle: 'estatua-ogum',
+    titulo: 'Estátua de Ogum',
+    preco: 94.90,
+    categoria: 'estatuas',
+    imagem: 'assets/images/estatua.svg',
+    descricao: 'Estátua de Ogum em resina, acabamento em bronze, 20 cm. Simboliza a força, a luta e a proteção dos caminhos.',
+  },
+  {
+    handle: 'roupa-de-santo-branca',
+    titulo: 'Roupa de Santo Branca',
+    preco: 149.90,
+    categoria: 'roupas',
+    imagem: 'assets/images/roupa.svg',
+    descricao: 'Conjunto de roupa de santo branca, confeccionado em algodão macio. Ideal para obrigações e rituais.',
+  },
+  {
+    handle: 'bata-religiosa-branca',
+    titulo: 'Bata Religiosa Branca',
+    preco: 119.90,
+    categoria: 'batas',
+    imagem: 'assets/images/bata.svg',
+    descricao: 'Bata religiosa branca, leve e confortável, com acabamento de qualidade. Tamanhos P, M, G e GG.',
+  },
+  {
+    handle: 'farinha-de-mandioca',
+    titulo: 'Farinha de Mandioca',
+    preco: 12.90,
+    categoria: 'farinha',
+    imagem: 'assets/images/farinha.svg',
+    descricao: 'Farinha de mandioca fina, selecionada, própria para ebós e oferendas.',
+  },
+  {
+    handle: 'cachaca-artesanal',
+    titulo: 'Cachaça Artesanal',
+    preco: 39.90,
+    categoria: 'cachaca',
+    imagem: 'assets/images/cachaca.svg',
+    descricao: 'Cachaça artesanal de alambique, 500 ml, produzida em pequenos lotes. Indicada para oferendas e rituais.',
+  },
+];
