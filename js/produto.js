@@ -26,7 +26,7 @@ if (!handle) {
       </div>
     `;
     document.getElementById('buy-btn').addEventListener('click', () => {
-      addToCart(product.handle);
+      addToCart(product.variantId);
     });
   }).catch(err => {
     container.innerHTML = `<p class="loading">Erro: ${err.message}</p>`;
